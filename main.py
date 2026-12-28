@@ -1,4 +1,8 @@
-"""Write the router one-liner entry to /output/entry.txt."""
+"""Write the router hostage-negotiator one-liner entry to /output/entry.txt.
+
+The router talked 99% of the download off the ledge; the last megabyte
+is holding out for a helicopter, two pizzas, and an apology from an ex.
+"""
 
 import os
 
